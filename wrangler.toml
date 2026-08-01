@@ -6,4 +6,4 @@ compatibility_date = "2026-08-01"
 bucket = "./"
 
 [vars]
-OPENAI_API_KEY = "your_openai_api_key_here"
+OPENAI_API_KEY = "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"
