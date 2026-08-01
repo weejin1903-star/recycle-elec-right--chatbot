@@ -7,7 +7,6 @@ export default {
         const body = await request.json();
         const userMessage = body.message;
 
-        // Call OpenAI API
         const response = await fetch("https://api.openai.com/v1/chat/completions", {
           method: "POST",
           headers: {
@@ -41,6 +40,7 @@ export default {
       }
     }
 
-    return new Response("Welcome to Recycle‑Elec‑Right Chatbot!");
+    // Serve static files (like index.html)
+    return env.ASSETS.fetch(request);
   }
 }
